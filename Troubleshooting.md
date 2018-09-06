@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## TOC
 * [Unicode Fonts](#unicode-fonts)  
   * [Some symbols are internally rendered bigger and then some small part of that rendered glyph is displayed](#some-symbols-are-internally-rendered-bigger-and-then-some-small-part-of-that-rendered-glyph-is-displayed)
