@@ -38,4 +38,13 @@ Graphical application gucharmap can display what glyphs a font supports.
 Font editing tool fontforge does not have the feature "colored fonts" and fails currently when loading them (like NotoColorEmoji).
 see [#2044](/fontforge/fontforge/issues/2044) , [#677](/fontforge/fontforge/issues/677)
 
+Popular bitmap fonts currently with bad display/CBDT:
+- [NotoColorEmoji](https://github.com/googlei18n/noto-fonts/) (Google)
+
+Emoji Fonts without CBDT:
+- Symbola (Windows)
+- [Twitter Color Emoji/twemoji-color-font](https://github.com/eosrei/twemoji-color-font)
+- [OpenMoji](https://github.com/hfg-gmuend/openmoji/)
+
 [Unicode Charts](https://www.unicode.org/charts/)
+[Emoji@commons](https://commons.wikimedia.org/wiki/Emoji)
